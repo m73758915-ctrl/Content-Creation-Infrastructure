@@ -1,0 +1,26 @@
+# ملفات مؤقتة وبيئات تشغيل
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# مفاتيح وأسرار: لا تُرفع أبداً
+.env
+*.key
+*.pem
+secrets.json
+
+# أوزان النماذج (كبيرة جداً، تُنزَّل عند أول تشغيل)
+models/
+*.onnx
+*.safetensors
+*.ckpt
+*.gguf
+
+# مخرجات التشغيل
+output/
+*.wav
+*.mp3
+*.mp4
+*.srt
